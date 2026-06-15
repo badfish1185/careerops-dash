@@ -1,13 +1,55 @@
 # Career-Ops Dash
 
-Career-Ops Dash is a standalone browser dashboard for a local [Career-Ops](https://github.com/santifer/career-ops) workspace. It does not store job-search data in this repo. Instead, the API reads and updates files from the Career-Ops checkout you point it at with `CAREEROPS_ROOT`.
+Career-Ops Dash is a polished local command center for a [Career-Ops](https://github.com/santifer/career-ops) workspace. It turns Markdown trackers, evaluation reports, scan history, pipeline queues, and follow-up data into a fast, beautiful web UI for deciding what to do next.
 
-Use it as a local command center for:
+It is designed for the real operating rhythm of a serious job search: know the best opportunity, understand why it matters, copy the right command brief, update the tracker, and keep the pipeline moving without digging through files.
 
-- Pipeline health, score distribution, status breakdowns, and weekly activity
-- Application review, prioritization, report summaries, and tracker writeback
-- Operations queues for pending pipeline items, scanner results, follow-ups, and targeting patterns
-- Markdown report viewing for generated Career-Ops evaluation reports
+![Career-Ops Dash command center](docs/screenshots/dashboard-overview.png)
+
+Screenshots use sanitized demo data.
+
+## Why It Feels Great
+
+- **Command-center UX:** the first screen is not a generic dashboard. It is a focused daily work queue with the next best action, score, status, report, tracker, job post, and writeback entry points in one place.
+- **Beautiful operational layout:** dense job-search data becomes calm, scannable, and decision-ready. The UI uses clear lanes, strong hierarchy, compact cards, and action-first controls.
+- **Source-of-truth integration:** Career-Ops remains the system of record. The dashboard reads the same files the CLI uses and shows exactly which file family powers each view.
+- **Action briefs built in:** copy-ready command briefs keep `/career-ops` workflows close to the record, report, score, status, and notes that justify the next step.
+- **Safe local writeback:** update tracker status and notes from the UI while keeping the write surface intentionally narrow and auditable.
+
+## Visual Tour
+
+### Applications Workspace
+
+Review one opportunity at a time, stage the next move, inspect fit, open reports, and write tracker updates without losing context.
+
+![Applications workspace](docs/screenshots/applications-workspace.png)
+
+### Operations Queues
+
+Track pending intake, scanner quality, follow-up pressure, recent outcomes, and targeting intelligence from the same files that power the Career-Ops CLI.
+
+![Operations command center](docs/screenshots/operations-command-center.png)
+
+### Report Action View
+
+Turn a long evaluation report into an action workspace: command, reads, expected output, guardrails, evidence, and the next operational step.
+
+![Report viewer action workspace](docs/screenshots/report-viewer.png)
+
+## Core Features
+
+Career-Ops Dash includes:
+
+- **Today command queue:** highlights the most important current opportunity and gives you direct actions for dossier review, tracker record, job post, and writeback.
+- **Pipeline metrics:** total records, active opportunities, top-fit count, score bands, funnel rates, PDF readiness, and weekly activity.
+- **Applications workspace:** filter by decision mode, pursue lane, follow-up queue, interview prep, archive, or all records.
+- **Tracker writeback:** update canonical status and notes in `data/applications.md` with preview and guardrails.
+- **Report summaries:** extracts recommendations, archetypes, legitimacy, remote policy, compensation, red flags, and action plans from Markdown reports.
+- **Operations center:** shows pending pipeline URLs, completed evaluations, scanner rows, follow-up pressure, and pattern diagnostics.
+- **Scanner promotion:** promote a scanner result into `data/pipeline.md` without manually editing the queue.
+- **Markdown report viewer:** browse generated reports with focused views for decision, evidence, risks, and actions.
+- **Copy-ready briefs:** every major workflow can produce context-rich instructions for the corresponding `/career-ops` command.
+- **Local-first privacy:** no hosted backend and no bundled private data. Your configured Career-Ops checkout remains the data source.
 
 ## Requirements
 
@@ -51,7 +93,7 @@ Open [http://localhost:5173](http://localhost:5173). Vite serves the React app a
    ls /Users/you/path/to/careerops
    ```
 
-2. Confirm the dashboard can see the core tracker files. At minimum, the best experience expects:
+2. Confirm the dashboard can see the core tracker files. The best experience expects:
 
    ```text
    data/applications.md
