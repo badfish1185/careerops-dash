@@ -8,11 +8,11 @@ $ARGUMENTS
 
 Load the evaluation context:
 - Read file: modes/_shared.md
-- Read file: modes/oferta.md
+- Read file: modes/evaluate.md
 - Read file: cv.md
 - Read file (if exists): modes/_profile.md
 - Read file (if exists): article-digest.md
 
-Then execute the full A-G evaluation as defined in modes/oferta.md.
+Then execute the full A-G evaluation as defined in modes/evaluate.md.
 After evaluation, save the report to reports/ and register in the tracker.
 """
